@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/1bdc2c77-906b-4172-b3dc-12d3f37b8008/console.sql" value="1bdc2c77-906b-4172-b3dc-12d3f37b8008" />
+    <file url="file://$PROJECT_DIR$/cinemabox/sql/fresher/f1_employees.sql" value="1bdc2c77-906b-4172-b3dc-12d3f37b8008" />
+    <file url="file://$PROJECT_DIR$/cinemabox/src/main/resources/data.sql" value="1bdc2c77-906b-4172-b3dc-12d3f37b8008" />
+    <file url="file://$PROJECT_DIR$/cinemabox/src/main/resources/schema.sql" value="1bdc2c77-906b-4172-b3dc-12d3f37b8008" />
+  </component>
+</project>
