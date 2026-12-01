@@ -4,7 +4,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 import vn.rikkei.cinemabox.showtime.Room;
 
-public class RoomResponse extends  {
+public class RoomResponse extends JpaRepository<Room, Long> {
 
 }
 
