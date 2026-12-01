@@ -3,7 +3,7 @@ SELECT m.title, r.name AS room_name, s.start_time, s.available_seats
 FROM showtimes s
 JOIN movies m ON s.movie_id = m.id
 JOIN rooms r ON s.room_id = r.id
-WHERE s.start_time >= '2026-12-05 18:00:00'
-AND s.start_time < '2026-12-05 23:59:59'
-AND s.available_seats >= 1
+WHERE CAST(s.start_time AS TIME) >= TIME '18:00:00'
+  AND CAST(s.start_time AS TIME) <= TIME '23:59:59'
+  AND s.available_seats >= 1
 ORDER BY s.start_time ASC, r.name ASC;
